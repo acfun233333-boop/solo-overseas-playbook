@@ -1,0 +1,6 @@
+page_id,cluster_type,target_url,primary_intent,direct_answer_h1,prerendered_html_block,schema_type,outbound_internal_links,status,gsc_impressions_28d,gsc_clicks_28d
+P-001,Core Utility,/tools/core-generator,Transactional/Tool,Generate [Deliverable] Online Free (No Signup),Summary block + field reference table + 5 FAQs,SoftwareApplication+FAQPage,/use-cases/smb-audit;/templates/checklist-sample,PLANNED,0,0
+P-002,Scenario,/use-cases/smb-audit,Commercial Investigation,How [Target Role] Completes [Task] in 10 Minutes,Step table + before/after comparison + tool CTA,HowTo+FAQPage,/tools/core-generator;/compare/manual-vs-tool,PLANNED,0,0
+P-003,Comparison,/compare/manual-vs-tool,Comparison,Spreadsheet vs Self-Serve Tool for [Task]: Honest Breakdown,Feature/cost/time comparison table with dated notes,FAQPage,/tools/core-generator;/pricing,PLANNED,0,0
+P-004,Template,/templates/checklist-sample,Informational/Template,Free [Task] Checklist Template (CSV & Preview),Full visible sample table in raw HTML,Article+FAQPage,/tools/core-generator;/guides/common-errors,PLANNED,0,0
+P-005,Troubleshooting,/guides/common-errors,Long-Tail Problem,7 Common [Task] Rejection Errors and Exact Fixes,Error-to-fix table + verification steps,HowTo,/tools/core-generator;/templates/checklist-sample,PLANNED,0,0

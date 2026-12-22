@@ -1,0 +1,4 @@
+test_id,date_utc,channel,account_age_days,hook_angle,sample_count,views_18h,author_likes_or_replies_18h,organic_saves_18h,site_clicks_18h,account_block_checked_incognito,wip_cap_decision,notes
+T-001,YYYY-MM-DD,X 1v1 Pain Replies,30+,Solve concrete compliance bottleneck first then link free helper,6,180,4,2,14,YES,VALIDATE_DOUBLE_DOWN,High author reply rate (66.7%) proves urgency
+T-002,YYYY-MM-DD,Zenn Technical Article (JP),7,Reproducible template + transparent self-serve tool (<70 char title),1,260,0,4,19,YES,VALIDATE_DOUBLE_DOWN,Wait >=24-48h before next post on new handle
+T-003,YYYY-MM-DD,Cross-Niche Legacy Shorts Channel,180,Unrelated topic uploaded onto old gaming channel,3,3,0,0,0,YES,STOP_CHANNEL_MISMATCH,Channel algorithm tagged for wrong vertical; do not extrapolate
