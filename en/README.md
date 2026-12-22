@@ -8,8 +8,8 @@
 
 4-Entry Niche Discovery → Single-Entity Star Architecture → SEO × GEO Crawling & Zero-Follower 18h Validation → Transparent Paywall → Process Funnel Compounding
 
-![Playbook](https://img.shields.io/badge/Core%20Guides-4%20Framework%20Playbooks-2ea44f)&nbsp;
-![Diagrams](https://img.shields.io/badge/Mermaid%20Diagrams-10-8250df)&nbsp;
+![Playbook](https://img.shields.io/badge/Core%20Guides-5%20Framework%20Playbooks-2ea44f)&nbsp;
+![Diagrams](https://img.shields.io/badge/Mermaid%20Diagrams-11-8250df)&nbsp;
 ![Cycle](https://img.shields.io/badge/Validation%20Cycle-90--Day%20Stage%20Gates-orange)&nbsp;
 ![Templates](https://img.shields.io/badge/Templates-4%20Ready%20Files-0ea5e9)&nbsp;
 ![Skill](https://img.shields.io/badge/Agent%20Skill-Pre--Launch%20Gate-0969da)
@@ -63,7 +63,8 @@ Labels on arrows are **mandatory Stage Gates**. Without gate evidence, trigger a
 | 01 | [Stage 1: 4-Entry Niche Discovery & Single-Entity Star Site](01-stage1-niche-and-entity-site.md) | Day 1–7 | How to spot US/JP high-ARPU gaps, avoid domain sprawl, and launch in 48h |
 | 02 | [Stage 2: SEO × GEO Overhaul & Zero-Follower Cold Start](02-stage2-seo-geo-and-cold-start.md) | Day 8–45 | How to make Google & LLMs read your site, change traffic lights, and validate in 18h |
 | 03 | [Stage 3: AHA Paywalls, B2B Security Baseline & Process Funnel](03-stage3-monetization-and-funnel.md) | Day 46–90 | How to skip penny-RPM ads, price transparently, pass CTO checks, and debug drop-offs |
-| Prompts | [PROMPTS.md: Copy-Paste Prompt Compendium](../PROMPTS.md) | Reference | All 8 structured prompts (`Input → Prompt → Output → Red Line`) in one file |
+| 04 | [Reference: Global Payments, MoR Tax, Email Hygiene & Risk](04-payments-tax-and-compliance.md) | Full Cycle | Choosing MoR vs. Stripe, preventing email bans, and keeping chargebacks < 0.5% |
+| Prompts | [PROMPTS.md: Copy-Paste Prompt Compendium](../PROMPTS.md) | Reference | All 10 structured prompts (`Input → Prompt → Output → Red Line`) in one file |
 | Templates | [templates/: Ready-to-Use CSV & Review Templates](../templates/README.md) | Execution | 6D niche sheet, star URL map, 18h cold-start log, and weekly funnel review |
 | Skill | [indie-launch-gate: Pre-Launch Readiness Audit Skill](../skills/indie-launch-gate/SKILL.md) | Agent Tool | Evidence-based 6-gate audit (`PASS / FIX / BLOCK`) for coding agents |
 | Script | [validate_repo.py: Automated Repo Compliance Validator](../scripts/validate_repo.py) | QA | Checks links, zh/en parity, Mermaid balance, badge counts, and secret leaks |

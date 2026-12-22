@@ -8,8 +8,8 @@
 
 从「词·站·事件·钱」四入口选品 → 单主站星型 SEO × GEO 架构 → 零粉冷启动 18h 证真 → 透明定价付费墙 → 过程漏斗复利
 
-![教程结构](https://img.shields.io/badge/核心手册-4%20篇框架型%20Playbook-2ea44f)&nbsp;
-![流程图](https://img.shields.io/badge/Mermaid%20流程图-10%20张-8250df)&nbsp;
+![教程结构](https://img.shields.io/badge/核心手册-5%20篇框架型%20Playbook-2ea44f)&nbsp;
+![流程图](https://img.shields.io/badge/Mermaid%20流程图-11%20张-8250df)&nbsp;
 ![规划周期](https://img.shields.io/badge/验证周期-90%20天阶段门-orange)&nbsp;
 ![模板包](https://img.shields.io/badge/实操模板-4%20份开箱即用-0ea5e9)&nbsp;
 ![配套Skill](https://img.shields.io/badge/Agent%20Skill-上线前门禁审计-0969da)
@@ -63,7 +63,8 @@ flowchart LR
 | 01 | [阶段一：四入口选品与单主站星型建站](01-stage1-niche-and-entity-site.md) | Day 1–7 | 怎么找 US/JP 高 ARPU 空白、为什么不做站群、怎么 2 天上线 |
 | 02 | [阶段二：SEO × GEO 硬核改造与 0 粉冷启动](02-stage2-seo-geo-and-cold-start.md) | Day 8–45 | 怎么让 Google/ChatGPT 读懂站点、改版红绿灯、0 粉怎么测真需求 |
 | 03 | [阶段三：高转化付费墙、B2B 安全基线与过程漏斗](03-stage3-monetization-and-funnel.md) | Day 46–90 | 怎么跳过几厘钱广告陷阱、定价与 AHA 弹窗、有流量不出单怎么查 |
-| Prompts | [PROMPTS.md：8 条核心提示词总册（一键复制）](../PROMPTS.md) | 速查 | 汇总全套「输入 → 提示词 → 输出 → 红线」可执行提示词 |
+| 04 | [通用篇：海外收款、MoR 税务、事务邮件与风控合规](04-payments-tax-and-compliance.md) | 全程 | 怎么选 MoR vs Stripe、防发信封号、把拒付率压到 0.5% 以下 |
+| Prompts | [PROMPTS.md：10 条核心提示词总册（一键复制）](../PROMPTS.md) | 速查 | 汇总全套「输入 → 提示词 → 输出 → 红线」可执行提示词 |
 | Templates | [templates/：4 份开箱即用 CSV / 复盘模板](../templates/README.md) | 执行 | 选品六维表、星型 URL 规划表、18h 冷启动对照表、周度漏斗复盘 |
 | Skill | [indie-launch-gate：出海站点上线前门禁审计 Skill](../skills/indie-launch-gate/SKILL.md) | Agent 工具 | 给 Claude Code / Codex / Antigravity 直接调用的发布前证据质检 |
 | Script | [validate_repo.py：仓库链接与合规口径自检脚本](../scripts/validate_repo.py) | 工程质检 | 一键检查死链、中英对称、Mermaid 闭合、禁止夸大词与脱敏红线 |
